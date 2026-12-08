@@ -22,6 +22,9 @@ in
   ];
   home.packages = [
   ];
+  home.sessionPath = [
+    "${config.home.homeDirectory}/workspace/tools/bin"
+  ];
   home.file = {
     ".ssh/config".text = lib.mkBefore ''
       Include ${config.home.homeDirectory}/.config/sandboxes/sandboxes/ssh/config
